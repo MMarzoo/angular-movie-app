@@ -1,0 +1,10 @@
+<app-header />
+<div style="margin-top: 5rem">
+  <router-outlet />
+</div>
+<!-- زر الرجوع لأعلى -->
+@if(showButton){
+<button class="back-to-top bg-black-btn" (click)="scrollToTop()">
+  <i class="fa-solid fa-angle-up iconup"></i>
+</button>
+}
